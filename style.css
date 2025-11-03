@@ -1,0 +1,189 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+:root {
+  --bg-color: #ffffff;
+  --text-color: #222222;
+  --accent-color: #6c63ff;
+}
+
+body.dark-mode {
+  --bg-color: #0d0d1a;
+  --text-color: #f0f0f0;
+  --accent-color: #bb86fc;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-family: 'Poppins', sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  transition: background 0.6s, color 0.6s;
+  overflow-x: hidden;
+}
+
+
+header {
+  min-height: 30vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 6rem 0 2rem 0;
+  text-align: center;
+}
+
+/* Removed .portfolio-box styles */
+
+/* Intro Section */
+.name {
+  font-size: 2.5rem;
+  color: var(--accent-color);
+  margin-top: 20px;
+  margin-bottom: 0.5rem;
+}
+
+.tagline {
+  font-size: 1.2rem;
+  color: #aaa;
+  text-align: center;
+  margin-top: 0;
+}
+
+
+#theme-toggle {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  font-size: 22px;
+  background: linear-gradient(145deg, #bb86fc, #6c63ff);
+  border: none;
+  border-radius: 50%;
+  padding: 12px;
+  cursor: pointer;
+  color: white;
+  box-shadow: 0 0 10px #6c63ff;
+  z-index: 10;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+#theme-toggle:hover {
+  transform: scale(1.2);
+  box-shadow: 0 0 20px #bb86fc;
+}
+
+
+main {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+
+section {
+  margin: 2rem 0;
+  padding: 1.5rem;
+  border-left: 4px solid var(--accent-color);
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.dark-mode section {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+h2 {
+  color: var(--accent-color);
+  margin-top: 0;
+}
+
+
+#skills ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+#skills li {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 5px 12px;
+  border-radius: 20px;
+  border: 1px solid var(--accent-color);
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+
+.coming-soon-card {
+  text-align: center;
+  padding: 2.5rem;
+  border-radius: 10px;
+  border: 2px dashed var(--accent-color);
+  color: #aaa;
+  opacity: 0.7;
+}
+
+
+footer {
+  text-align: center;
+  padding: 2rem 1rem;
+  background: #1a1a2e;
+  color: white;
+  margin-top: 3rem;
+  border-top: 2px solid var(--accent-color);
+  
+}
+
+.socials a {
+  color: white;
+  margin: 0 15px;
+  font-size: 1.8rem;
+  transition: transform 0.3s, color 0.3s, text-shadow 0.3s;
+}
+
+.socials a:hover {
+  transform: scale(1.2);
+  color: #ffdf6c;
+  text-shadow: 0 0 10px #ffdf6c, 0 0 20px #ffdf6c;
+}
+
+
+.side-glow {
+  position: fixed;
+  top: 0;
+  width: 200px;
+  height: 100%;
+  background: radial-gradient(circle, rgba(187,134,252,0.3) 0%, transparent 70%);
+  z-index: -1;
+  filter: blur(50px);
+}
+
+.left-glow {
+  left: 0;
+}
+
+.right-glow {
+  right: 0;
+}
+
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+#intro, main, footer {
+  animation: fadeIn 0.8s ease-out 0.2s forwards;
+  opacity: 0; 
+}
