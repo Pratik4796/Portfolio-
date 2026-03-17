@@ -1,8 +1,8 @@
 const themeToggle = document.getElementById("theme-toggle");
 const body = document.body;
 
-let darkMode = true; 
-themeToggle.textContent = "☀️"; 
+let darkMode = true;
+themeToggle.textContent = "☀️";
 
 
 themeToggle.addEventListener("click", () => {

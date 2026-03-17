@@ -135,7 +135,7 @@ footer {
   color: white;
   margin-top: 3rem;
   border-top: 2px solid var(--accent-color);
-  
+
 }
 
 .socials a {
@@ -185,5 +185,5 @@ footer {
 
 #intro, main, footer {
   animation: fadeIn 0.8s ease-out 0.2s forwards;
-  opacity: 0; 
+  opacity: 0;
 }
