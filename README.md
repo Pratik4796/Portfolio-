@@ -6,11 +6,6 @@
 
 This is my personal portfolio website showcasing my skills, projects, and achievements as an aspiring Software Development Engineer (SDE).
 
-🔗 **Live Website:**
-https://portfolio-1z6.pages.dev/
-
----
-
 ## 🧑‍💻 About Me
 
 I am an aspiring Software Development Engineer with strong foundations in Data Structures and Algorithms and hands-on experience in Full Stack Development using the MERN stack.
